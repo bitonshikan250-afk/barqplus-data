@@ -1,0 +1,631 @@
+{
+  "format": "barqplus-update",
+  "schema": 1,
+  "revision": 2,
+  "published_on": "2026-12-05",
+  "app": {
+    "package": "tj.barqplus.app",
+    "version": "1.0.0",
+    "version_code": 1
+  },
+  "tariffs": {
+    "schema_version": 1,
+    "release": "0.1.0",
+    "reviewed_on": "2026-12-04",
+    "currency": "TJS",
+    "periods": [
+      {
+        "id": "law165",
+        "effective_from": "2025-04-01",
+        "effective_to_inclusive": "2026-01-31",
+        "groups": [
+          {
+            "id": "industry",
+            "legal_group": 1,
+            "label_tg": "Корхонаҳои саноатӣ ва ғайрисаноатӣ",
+            "label_ru": "Промышленные и непромышленные потребители",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.8090",
+                "rate_units_1e4_tjs": 8090
+              }
+            ],
+            "vat_mode": "exclusive",
+            "eligibility_tg": "Категория аз рӯйи шартнома; гурӯҳи 1.",
+            "source_id": "law165",
+            "requires_eligibility_confirmation": false
+          },
+          {
+            "id": "budget",
+            "legal_group": 2,
+            "label_tg": "Буҷетӣ, коммуналӣ, варзиш, нақбҳо ва нақлиёти барқӣ",
+            "label_ru": "Бюджетные, коммунальные, спортивные объекты, тоннели, электротранспорт",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.3536",
+                "rate_units_1e4_tjs": 3536
+              }
+            ],
+            "vat_mode": "exclusive",
+            "eligibility_tg": "Барои тарифи буҷетӣ дар соли 2026 ҳуҷҷати муҳрдори Вазорати молия зарур аст; муассисаҳои ғайритиҷоратии аз буҷет ё фондҳои башардӯстона маблағгузоришаванда тибқи эзоҳ. Нақлиёти барқии тобеи мақомоти шаҳр/ноҳия.",
+            "source_id": "law165",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "irrigation",
+            "legal_group": 3,
+            "label_tg": "Обёрии мошинӣ ва пойгоҳҳои Агентии беҳдошти замин",
+            "label_ru": "Машинное орошение и ремонтно-производственные базы Агентства мелиорации",
+            "rates": [
+              {
+                "from_month": 4,
+                "to_month": 9,
+                "rate_tjs_per_kwh": "0.1227",
+                "rate_units_1e4_tjs": 1227
+              },
+              {
+                "from_month": 10,
+                "to_month": 3,
+                "rate_tjs_per_kwh": "0.3536",
+                "rate_units_1e4_tjs": 3536
+              }
+            ],
+            "vat_mode": "not_add",
+            "eligibility_tg": "Танҳо иншооти дар гурӯҳи 3 номбаршуда; на тамоми кишоварзӣ.",
+            "source_id": "law165",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "melioration",
+            "legal_group": 4,
+            "label_tg": "Чоҳҳои амудӣ ва пойгоҳҳои мелиоративӣ",
+            "label_ru": "Мелиоративные вертикальные скважины и насосные станции",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.1227",
+                "rate_units_1e4_tjs": 1227
+              }
+            ],
+            "vat_mode": "not_add",
+            "eligibility_tg": "Дар эзоҳи 1-и №709 гурӯҳи 4 алоҳида аз ААИ истисно нашудааст; татбиқи ААИ аз таъминкунанда тасдиқ шавад. То он вақт танҳо маблағи асосӣ.",
+            "source_id": "law165",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "water",
+            "legal_group": 5,
+            "label_tg": "Насосҳои оби нӯшокӣ ва канализатсия",
+            "label_ru": "Насосы питьевой воды и канализации",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.1681",
+                "rate_units_1e4_tjs": 1681
+              }
+            ],
+            "vat_mode": "not_add",
+            "eligibility_tg": "Насосҳои инфиродӣ дохил намешаванд.",
+            "source_id": "law165",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "metallurgy",
+            "legal_group": 6,
+            "label_tg": "Комбинати металлургии Тоҷикистон",
+            "label_ru": "Таджикский металлургический комбинат",
+            "rates": [
+              {
+                "from_month": 5,
+                "to_month": 9,
+                "rate_tjs_per_kwh": "0.1419",
+                "rate_units_1e4_tjs": 1419
+              },
+              {
+                "from_month": 10,
+                "to_month": 4,
+                "rate_tjs_per_kwh": "0.8090",
+                "rate_units_1e4_tjs": 8090
+              }
+            ],
+            "vat_mode": "exclusive",
+            "eligibility_tg": "Танҳо корхонаи номбаршуда; соли 2025 мавсимӣ буд.",
+            "source_id": "law165",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "aluminium",
+            "legal_group": 7,
+            "label_tg": "Ширкати Алюминийи Тоҷик",
+            "label_ru": "Таджикская алюминиевая компания",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.2077",
+                "rate_units_1e4_tjs": 2077
+              }
+            ],
+            "vat_mode": "not_add",
+            "eligibility_tg": "Танҳо корхонаи номбаршуда.",
+            "source_id": "law165",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "azot_smart",
+            "legal_group": 8,
+            "label_tg": "Азот",
+            "label_ru": "Азот",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.3536",
+                "rate_units_1e4_tjs": 3536
+              }
+            ],
+            "vat_mode": "not_add",
+            "eligibility_tg": "Дар соли 2025 танҳо Азот; дар соли 2026 инчунин КВД Шаҳри ҳушманди мақомоти иҷроияи Душанбе.",
+            "source_id": "law165",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "textile",
+            "legal_group": 9,
+            "label_tg": "Фабрикаҳои тасдиқшудаи коркарди ниҳоии пахта",
+            "label_ru": "Утверждённые текстильные фабрики конечной переработки хлопка",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.4045",
+                "rate_units_1e4_tjs": 4045
+              }
+            ],
+            "vat_mode": "exclusive",
+            "eligibility_tg": "Рӯйхати тасдиқшуда ва мувофиқаи мақомоти номбаршуда. Соли 2025 танҳо коргоҳҳои истеҳсолӣ, бе маъмурият ва анборҳо.",
+            "source_id": "law165",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "private_education",
+            "legal_group": 10,
+            "label_tg": "Муассисаҳои таълимии ғайрибуҷетии муайян",
+            "label_ru": "Указанные небюджетные образовательные и детские учреждения",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.6070",
+                "rate_units_1e4_tjs": 6070
+              }
+            ],
+            "vat_mode": "exclusive",
+            "eligibility_tg": "Танҳо муассисаҳои мувофиқ ба таърифи гурӯҳи 10; на ҳама муассисаҳои хусусӣ.",
+            "source_id": "law165",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "household",
+            "legal_group": 11,
+            "label_tg": "Аҳолӣ",
+            "label_ru": "Население",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.3536",
+                "rate_units_1e4_tjs": 3536
+              }
+            ],
+            "vat_mode": "not_add",
+            "eligibility_tg": "Ҳадди 10000 кВт·соат дар як моҳ; қисми зиёдатӣ бо нархи гурӯҳи 1. ААИ барои қисми зиёдатӣ алоҳида тасдиқ шавад.",
+            "source_id": "law165",
+            "requires_eligibility_confirmation": false,
+            "monthly_tier": {
+              "threshold_kwh": 10000,
+              "excess_rate_group": "industry",
+              "excess_vat_mode": "review"
+            }
+          },
+          {
+            "id": "ev_commercial",
+            "legal_group": 1,
+            "label_tg": "Нуқтаҳои тиҷоратии барқпуркунӣ",
+            "label_ru": "Коммерческие зарядные станции",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.8090",
+                "rate_units_1e4_tjs": 8090
+              }
+            ],
+            "vat_mode": "exclusive",
+            "eligibility_tg": "2026 гурӯҳи 12; 2025 тибқи эзоҳи 6, гурӯҳи 1. Эҳтиёҷи шахсии аҳолӣ ва нақлиёти мақомоти иҷроия аз гурӯҳи 12 истисно.",
+            "source_id": "law165",
+            "requires_eligibility_confirmation": true
+          }
+        ],
+        "wholesale": [
+          {
+            "id": "generation",
+            "rate_tjs_per_kwh": "0.1637",
+            "rate_units_1e4_tjs": 1637,
+            "vat_mode": "exclusive",
+            "source_id": "law165",
+            "scope": "sector_only"
+          },
+          {
+            "id": "transmission",
+            "rate_tjs_per_kwh": "0.0357",
+            "rate_units_1e4_tjs": 357,
+            "vat_mode": "exclusive",
+            "source_id": "law165",
+            "scope": "sector_only"
+          }
+        ],
+        "provider": "distribution_tj",
+        "status": "historical"
+      },
+      {
+        "id": "law709",
+        "effective_from": "2026-02-01",
+        "effective_to_inclusive": null,
+        "groups": [
+          {
+            "id": "industry",
+            "legal_group": 1,
+            "label_tg": "Корхонаҳои саноатӣ ва ғайрисаноатӣ",
+            "label_ru": "Промышленные и непромышленные потребители",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.9465",
+                "rate_units_1e4_tjs": 9465
+              }
+            ],
+            "vat_mode": "exclusive",
+            "eligibility_tg": "Категория аз рӯйи шартнома; гурӯҳи 1.",
+            "source_id": "law709",
+            "requires_eligibility_confirmation": false
+          },
+          {
+            "id": "budget",
+            "legal_group": 2,
+            "label_tg": "Буҷетӣ, коммуналӣ, варзиш, нақбҳо ва нақлиёти барқӣ",
+            "label_ru": "Бюджетные, коммунальные, спортивные объекты, тоннели, электротранспорт",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.4137",
+                "rate_units_1e4_tjs": 4137
+              }
+            ],
+            "vat_mode": "exclusive",
+            "eligibility_tg": "Барои тарифи буҷетӣ дар соли 2026 ҳуҷҷати муҳрдори Вазорати молия зарур аст; муассисаҳои ғайритиҷоратии аз буҷет ё фондҳои башардӯстона маблағгузоришаванда тибқи эзоҳ. Нақлиёти барқии тобеи мақомоти шаҳр/ноҳия.",
+            "source_id": "law709",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "irrigation",
+            "legal_group": 3,
+            "label_tg": "Обёрии мошинӣ ва пойгоҳҳои Агентии беҳдошти замин",
+            "label_ru": "Машинное орошение и ремонтно-производственные базы Агентства мелиорации",
+            "rates": [
+              {
+                "from_month": 4,
+                "to_month": 9,
+                "rate_tjs_per_kwh": "0.1436",
+                "rate_units_1e4_tjs": 1436
+              },
+              {
+                "from_month": 10,
+                "to_month": 3,
+                "rate_tjs_per_kwh": "0.4137",
+                "rate_units_1e4_tjs": 4137
+              }
+            ],
+            "vat_mode": "not_add",
+            "eligibility_tg": "Танҳо иншооти дар гурӯҳи 3 номбаршуда; на тамоми кишоварзӣ.",
+            "source_id": "law709",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "melioration",
+            "legal_group": 4,
+            "label_tg": "Чоҳҳои амудӣ ва пойгоҳҳои мелиоративӣ",
+            "label_ru": "Мелиоративные вертикальные скважины и насосные станции",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.1436",
+                "rate_units_1e4_tjs": 1436
+              }
+            ],
+            "vat_mode": "review",
+            "eligibility_tg": "Дар эзоҳи 1-и №709 гурӯҳи 4 алоҳида аз ААИ истисно нашудааст; татбиқи ААИ аз таъминкунанда тасдиқ шавад. То он вақт танҳо маблағи асосӣ.",
+            "source_id": "law709",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "water",
+            "legal_group": 5,
+            "label_tg": "Насосҳои оби нӯшокӣ ва канализатсия",
+            "label_ru": "Насосы питьевой воды и канализации",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.1967",
+                "rate_units_1e4_tjs": 1967
+              }
+            ],
+            "vat_mode": "not_add",
+            "eligibility_tg": "Насосҳои инфиродӣ дохил намешаванд.",
+            "source_id": "law709",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "metallurgy",
+            "legal_group": 6,
+            "label_tg": "Комбинати металлургии Тоҷикистон",
+            "label_ru": "Таджикский металлургический комбинат",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.2430",
+                "rate_units_1e4_tjs": 2430
+              }
+            ],
+            "vat_mode": "exclusive",
+            "eligibility_tg": "Танҳо корхонаи номбаршуда; соли 2025 мавсимӣ буд.",
+            "source_id": "law709",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "aluminium",
+            "legal_group": 7,
+            "label_tg": "Ширкати Алюминийи Тоҷик",
+            "label_ru": "Таджикская алюминиевая компания",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.2430",
+                "rate_units_1e4_tjs": 2430
+              }
+            ],
+            "vat_mode": "not_add",
+            "eligibility_tg": "Танҳо корхонаи номбаршуда.",
+            "source_id": "law709",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "azot_smart",
+            "legal_group": 8,
+            "label_tg": "Азот ва КВД Шаҳри ҳушманд",
+            "label_ru": "Азот и ГУП Умный город",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.4137",
+                "rate_units_1e4_tjs": 4137
+              }
+            ],
+            "vat_mode": "not_add",
+            "eligibility_tg": "Дар соли 2025 танҳо Азот; дар соли 2026 инчунин КВД Шаҳри ҳушманди мақомоти иҷроияи Душанбе.",
+            "source_id": "law709",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "textile",
+            "legal_group": 9,
+            "label_tg": "Фабрикаҳои тасдиқшудаи коркарди ниҳоии пахта",
+            "label_ru": "Утверждённые текстильные фабрики конечной переработки хлопка",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.4733",
+                "rate_units_1e4_tjs": 4733
+              }
+            ],
+            "vat_mode": "exclusive",
+            "eligibility_tg": "Рӯйхати тасдиқшуда ва мувофиқаи мақомоти номбаршуда. Соли 2025 танҳо коргоҳҳои истеҳсолӣ, бе маъмурият ва анборҳо.",
+            "source_id": "law709",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "private_education",
+            "legal_group": 10,
+            "label_tg": "Муассисаҳои таълимии ғайрибуҷетии муайян",
+            "label_ru": "Указанные небюджетные образовательные и детские учреждения",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.7102",
+                "rate_units_1e4_tjs": 7102
+              }
+            ],
+            "vat_mode": "exclusive",
+            "eligibility_tg": "Танҳо муассисаҳои мувофиқ ба таърифи гурӯҳи 10; на ҳама муассисаҳои хусусӣ.",
+            "source_id": "law709",
+            "requires_eligibility_confirmation": true
+          },
+          {
+            "id": "household",
+            "legal_group": 11,
+            "label_tg": "Аҳолӣ",
+            "label_ru": "Население",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.4137",
+                "rate_units_1e4_tjs": 4137
+              }
+            ],
+            "vat_mode": "not_add",
+            "eligibility_tg": "Ҳадди 10000 кВт·соат дар як моҳ; қисми зиёдатӣ бо нархи гурӯҳи 1. ААИ барои қисми зиёдатӣ алоҳида тасдиқ шавад.",
+            "source_id": "law709",
+            "requires_eligibility_confirmation": false,
+            "monthly_tier": {
+              "threshold_kwh": 10000,
+              "excess_rate_group": "industry",
+              "excess_vat_mode": "review"
+            }
+          },
+          {
+            "id": "ev_commercial",
+            "legal_group": 12,
+            "label_tg": "Нуқтаҳои тиҷоратии барқпуркунӣ",
+            "label_ru": "Коммерческие зарядные станции",
+            "rates": [
+              {
+                "rate_tjs_per_kwh": "0.9465",
+                "rate_units_1e4_tjs": 9465
+              }
+            ],
+            "vat_mode": "exclusive",
+            "eligibility_tg": "2026 гурӯҳи 12; 2025 тибқи эзоҳи 6, гурӯҳи 1. Эҳтиёҷи шахсии аҳолӣ ва нақлиёти мақомоти иҷроия аз гурӯҳи 12 истисно.",
+            "source_id": "law709",
+            "requires_eligibility_confirmation": true
+          }
+        ],
+        "wholesale": [
+          {
+            "id": "generation",
+            "rate_tjs_per_kwh": "0.2477",
+            "rate_units_1e4_tjs": 2477,
+            "vat_mode": "exclusive",
+            "source_id": "law709",
+            "scope": "sector_only"
+          },
+          {
+            "id": "transmission",
+            "rate_tjs_per_kwh": "0.0455",
+            "rate_units_1e4_tjs": 455,
+            "vat_mode": "exclusive",
+            "source_id": "law709",
+            "scope": "sector_only"
+          }
+        ],
+        "provider": "distribution_tj",
+        "status": "active_as_of_review"
+      }
+    ],
+    "providers": [
+      {
+        "id": "distribution_tj",
+        "name_tg": "Шабакаҳои тақсимоти барқ",
+        "status": "verified_schedule"
+      },
+      {
+        "id": "pamir",
+        "name_tg": "Помир Энерҷӣ",
+        "status": "pending_verification",
+        "auto_calculation": false,
+        "rate_tjs_per_kwh": null,
+        "source_id": "pamir",
+        "fallback": "manual_rate_from_bill"
+      },
+      {
+        "id": "custom",
+        "name_tg": "Тарифи шартномавӣ / дастӣ",
+        "status": "user_input",
+        "auto_calculation": false
+      }
+    ],
+    "special_rules": [
+      {
+        "id": "network_own_use",
+        "rule_tg": "Эҳтиёҷи худии Шабакаҳои интиқоли барқ аз рӯйи тарифи харид аз Барқи Тоҷик; ба шартнома ва тасҳеҳот вобаста аст.",
+        "source_id": "law709",
+        "auto_calculation": false
+      },
+      {
+        "id": "energy_sector_pumps",
+        "rule_tg": "Насосҳои корхонаҳои истеҳсол, интиқол ва тақсимоти барқ: тарифи зимистонаи гурӯҳи 3 (0,4137 сомонӣ); ААИ аз рӯйи шартнома тасдиқ шавад.",
+        "source_id": "law709",
+        "auto_calculation": false
+      }
+    ]
+  },
+  "taxes": {
+    "schema_version": 1,
+    "release": "0.1.0",
+    "reviewed_on": "2026-12-04",
+    "currency": "TJS",
+    "standard_vat": [
+      {
+        "from": "2024-01-01",
+        "to_inclusive": "2026-12-31",
+        "percent": 14,
+        "source_id": "tax"
+      },
+      {
+        "from": "2027-01-01",
+        "to_inclusive": null,
+        "percent": 13,
+        "source_id": "tax",
+        "status": "scheduled_as_of_review"
+      }
+    ],
+    "modes": {
+      "exclusive": "Add standard VAT only for taxable supply; exemptions require confirmation.",
+      "not_add": "Tariff excepted from tax-exclusive list; do not automatically add VAT. Not a claim of exemption.",
+      "review": "Show base amount; do not present final tax-inclusive total until confirmed."
+    }
+  },
+  "sources": {
+    "schema_version": 1,
+    "release": "0.1.0",
+    "reviewed_on": "2026-12-04",
+    "currency": "TJS",
+    "sources": [
+      {
+        "id": "law709",
+        "title": "Қарори №709 — Вазорати энергетика",
+        "url": "https://www.mewr.tj/?page_id=2914",
+        "type": "primary",
+        "scope": "Замимаҳои 1–2 ва эзоҳҳо"
+      },
+      {
+        "id": "registry709",
+        "title": "Феҳристи ҳуқуқӣ №709",
+        "url": "https://mmih.adlia.tj/Search/DocumentView?DocumentId=171520",
+        "type": "primary",
+        "scope": "Эътибор аз 01.02.2026"
+      },
+      {
+        "id": "law165",
+        "title": "Қарори №165 — Вазорати энергетика",
+        "url": "https://www.mewr.tj/?lang=tj&p=4502",
+        "type": "primary",
+        "scope": "Замимаҳои 1–2 ва эзоҳҳо; таърихӣ"
+      },
+      {
+        "id": "registry165",
+        "title": "Феҳристи ҳуқуқӣ №165",
+        "url": "https://mmih.adlia.tj/SEARCH/DocumentView?DocumentId=167802",
+        "type": "primary",
+        "scope": "01.04.2025–31.01.2026"
+      },
+      {
+        "id": "tax",
+        "title": "Кодекси андоз, моддаҳои 264, 397(4)",
+        "url": "https://ncz.tj/node/1605",
+        "type": "primary",
+        "scope": "Меъёри умумии ААИ"
+      },
+      {
+        "id": "method590",
+        "title": "Методологияи тарифҳо №590",
+        "url": "https://mmih.adlia.tj/SEARCH/DocumentView?DocumentId=174267",
+        "type": "primary",
+        "scope": "Методология, на ҷадвали нави нарх"
+      },
+      {
+        "id": "pamir",
+        "title": "Помир Энерҷӣ — истеъмолкунандагон",
+        "url": "https://www.pamirenergy.com/consumers/",
+        "type": "provider",
+        "scope": "Нархи дақиқи ҷорӣ ва субсидияҳо тасдиқ нашуданд"
+      },
+      {
+        "id": "pamir_contact",
+        "title": "Тамос бо Помир Энерҷӣ",
+        "url": "https://www.pamirenergy.com/contacts/",
+        "type": "provider",
+        "scope": "Барои тасдиқи тариф"
+      },
+      {
+        "id": "devices_method",
+        "title": "Virginia Tech — Estimating Appliance Energy Use",
+        "url": "https://www.pubs.ext.vt.edu/2901/2901-9014/2901-9014.html",
+        "type": "technical",
+        "scope": "Усули ҳисоб; иқтидор аз тамғаи асбоб"
+      },
+      {
+        "id": "devices_examples",
+        "title": "Ohio Consumers’ Counsel — appliance wattage",
+        "url": "https://www.occ.ohio.gov/factsheet/watts-driving-your-electric-bill",
+        "type": "technical",
+        "scope": "Намунаҳои умумӣ; на тасдиқи ҳар асбоб"
+      }
+    ]
+  }
+}
